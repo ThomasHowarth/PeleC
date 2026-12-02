@@ -64,6 +64,9 @@ class SootModel;
 #ifdef PELE_USE_SPRAY
 class SprayParticleContainer;
 #endif
+namespace pele::physics::turbinflow {
+struct TurbInflow;
+} // namespace pele::physics::turbinflow
 
 AMREX_FORCE_INLINE static bool
 ebInDomain()
@@ -76,10 +79,6 @@ ebInDomain()
 
 // AmrLevel-derived class for hyperbolic conservation equations for stellar
 // media
-
-namespace pele::physics::turbinflow {
-struct TurbInflow;
-} // namespace pele::physics::turbinflow
 
 class PeleC : public amrex::AmrLevel
 {

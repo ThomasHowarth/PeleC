@@ -21,7 +21,6 @@
 #include "ProblemSpecificFunctions.H"
 #include "prob_parm.H"
 #include "PeleCUtilities.H"
-#include "turbinflow.H"
 
 AMREX_GPU_DEVICE
 AMREX_FORCE_INLINE
