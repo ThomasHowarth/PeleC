@@ -11,6 +11,7 @@ using namespace MASA;
 #include "Transport.H"
 #include "mechanism.H"
 #include "PeleC.H"
+#include "turbinflow.H"
 #include "Derive.H"
 #include "IndexDefines.H"
 #include "prob.H"

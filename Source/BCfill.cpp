@@ -12,6 +12,7 @@
 #endif
 
 #include "PeleC.H"
+#include "turbinflow.H"
 #include "prob.H"
 #include "NSCBC.H"
 

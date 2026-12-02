@@ -25,6 +25,7 @@ using namespace MASA;
 #endif
 
 #include "PeleC.H"
+#include "turbinflow.H"
 #include "Derive.H"
 #include "prob.H"
 #include "Timestep.H"

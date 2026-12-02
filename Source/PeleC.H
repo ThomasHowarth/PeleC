@@ -22,7 +22,6 @@
 #include "prob_parm.H"
 #include "PelePhysics.H"
 #include "ReactorBase.H"
-#include "turbinflow.H"
 #include "SparseData.H"
 #include "EBStencilTypes.H"
 #include "DiagBase.H"
@@ -77,6 +76,10 @@ ebInDomain()
 
 // AmrLevel-derived class for hyperbolic conservation equations for stellar
 // media
+
+namespace pele::physics::turbinflow {
+struct TurbInflow;
+} // namespace pele::physics::turbinflow
 
 class PeleC : public amrex::AmrLevel
 {
