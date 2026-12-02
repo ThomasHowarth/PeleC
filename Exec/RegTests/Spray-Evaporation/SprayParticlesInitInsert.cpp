@@ -1,8 +1,6 @@
 
 #include <SprayParticles.H>
-#include <AMReX_Particles.H>
 #include <PeleC.H>
-#include "prob.H"
 
 bool
 SprayParticleContainer::injectParticles(

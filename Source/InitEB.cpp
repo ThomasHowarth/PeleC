@@ -2,7 +2,6 @@
 
 #include "AMReX_EB_Redistribution.H"
 #include "EB.H"
-#include "prob.H"
 #include "PeleCUtilities.H"
 #include "Geometry.H"
 

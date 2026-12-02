@@ -1,7 +1,6 @@
 
 #include "SprayParticles.H"
 #include "SprayInjection.H"
-#include "prob.H"
 
 bool
 SprayParticleContainer::injectParticles(

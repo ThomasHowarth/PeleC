@@ -1,6 +1,5 @@
 #include <AMReX_REAL.H>
 #include <AMReX_GpuQualifiers.H>
-#include <AMReX_GpuMemory.H>
 
 #include "PeleC.H"
 #include "IndexDefines.H"

@@ -9,10 +9,9 @@
 #include <omp.h>
 #endif
 
-#include <AMReX_Utility.H>
+#include <AMReX_FileSystem.H>
 #include <AMReX_buildInfo.H>
 #include <AMReX_ParmParse.H>
-#include <AMReX_EBMultiFabUtil.H>
 
 #include "mechanism.H"
 #include "PltFileManager.H"

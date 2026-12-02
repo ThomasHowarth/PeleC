@@ -9,7 +9,6 @@
 #include <AMReX_EBAmrUtil.H>
 
 #ifdef AMREX_PARTICLES
-#include <AMReX_Particles.H>
 #ifdef PELE_USE_SPRAY
 #include "SprayParticles.H"
 #endif

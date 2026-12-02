@@ -1,7 +1,6 @@
 
 #include "SprayInjection.H"
 #include "PeleC.H"
-#include "prob.H"
 
 bool
 SprayParticleContainer::injectParticles( // NOLINT
