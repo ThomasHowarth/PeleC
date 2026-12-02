@@ -74,6 +74,7 @@ struct SpeciesEnergyFlux
   }
 };
 
+// Needs the complete SRK type, which EOS.H only provides in SRK builds
 #ifdef USE_SRK_EOS
 template <>
 struct SpeciesEnergyFlux<pele::physics::eos::SRK>
@@ -153,7 +154,7 @@ struct SpeciesEnergyFlux<pele::physics::eos::SRK>
     }
   }
 };
-#endif
+#endif // USE_SRK_EOS
 
 struct FluxTypes
 {
