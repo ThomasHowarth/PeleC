@@ -74,6 +74,7 @@ struct SpeciesEnergyFlux
   }
 };
 
+#ifdef USE_SRK_EOS
 template <>
 struct SpeciesEnergyFlux<pele::physics::eos::SRK>
 {
@@ -152,6 +153,7 @@ struct SpeciesEnergyFlux<pele::physics::eos::SRK>
     }
   }
 };
+#endif
 
 struct FluxTypes
 {
